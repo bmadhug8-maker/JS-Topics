@@ -15,30 +15,6 @@
     </form>
 
     <!-- Internal Script to process the user input -->
-    <script>
-        // Using the DOM to process the form inputs
-        const form = document.querySelector("form").addEventListener("submit", (event) => {
-            event.preventDefault(); // suppress the default actions
-            
-            // Obtain the user's input from txtInput
-            let result = document.getElementById("txtInput").value;
-
-            // Validate that the user submitted a number
-            if(isNaN(result)){
-                return alert("You did not enter a phone number!");
-            }
-
-            // Validate that the user input is of a length of 8 numbers
-            if(result.length != 8){
-                return alert("You need to enter a 8-digit number!");
-            }
-
-            // If all of the above passes, then we thank the user
-            result = "+65 - " + result;
-            return alert(`Thank you, we will contact you at ${result}`);
-
-        });
-    </script>
 
 </body>
 </html>

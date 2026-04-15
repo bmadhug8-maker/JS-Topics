@@ -4,144 +4,91 @@
 
 // Basic array
 // This is just an example, the best practice is to store a single data type to an array
-const myArray = [1, 2, 3, 4, "Hello", true, null];
-console.log(myArray.length);
+
+
+// An array SHOULD be used with values of a single data type
+
+
+// A) ARRAY PROPERTIES
 
 // B) ARRAY METHODS
 
 // i - map function of an array
-// Implement your code here
-const mappedArray = [1, 2, 3, 4, 5, 6]; 
 
-const multiplyArrBy10 = mappedArray.map(item => item * 10); /* Short-hand of the arrow function */
-console.log(multiplyArrBy10);
+// Callback function #2 as an arrow function in its full form:
+
+// Callback function #3 as a conventional function:
+
+// Callback function #4, using a dedicated function within the arrow function:
 
 // ii - filter function of an array
-// Implement your code here
-const vowels = ["a", "e", "i", "o"];
-
-// ? re-write the example below using an arrow function (long-form)
-const filteredVowels = vowels.filter(vowel => vowel === "a" || vowel === "u");
-console.log(filteredVowels);
 
 // iii - sort function of an array
-// Implement your code here
-const nums =  [1, 3, 2, 5, 4, 6]; 
-const names = ["James", "Chris", "Max", "Lenon"];
 
 // Sort by descending order
-// Implement your code here
-const descendNums = nums.sort((a, b) => a > b ? -1 : 1 );
-console.log("descendNums", descendNums);
 
-const ascendNums = nums.sort((a, b) => a > b ? 1 : -1 ); /* num.sort() acheives the same: ascending sort */
-console.log("ascendNums", ascendNums);
-
-// Sort by descending order
-// Implement your code here
-const descendNames = names.sort((a, b) => a > b ? -1 : 1 );
-console.log(descendNames);
-
-const ascendNames = names.sort();   /* By default, array.sort() sorts in ascending order */
-console.log(ascendNames);
+// Sort by ascending order
 
 // iv - reduce function of an array
-// Implement your code here
-const numbers = new Array(1, 2, 3, 4);
-const product_of_arr = numbers.reduce((a, b) => a * b);     // 24
-console.log(product_of_arr);
 
-// another approach of applying a reduce function of an array
-// Implement your code here
-const arr = new Array(2, 3, 4, 5);
+// v - manipulating data on an existing array
 
-function product(a, b){
-    return a * b;
-}
+// push() a value to the end of an array
 
-const resultOfProduct = arr.reduce(product);
-console.log(resultOfProduct);
+// splice() data
 
-// append elements to an EXISTING array
-const teamList = ["Tanna", "Shalyn", "Zhang", "Francis"];   // 0 - 3
-teamList.push("Muhaimin");                                  // 0 - 4
-console.log(teamList.length);
-console.log(teamList);
-
-// remove the last element of an EXISTING array
-teamList.pop();                                             // intrinsically known to remove lst element
-console.log(teamList.length);                               // 0 - 3 
-console.log(teamList);                                      // 4 names
-
-// shift and unshift elements of an array
-const mag7 = ["FB", "AMZN", "AAPL", "TSLA", "GOOG"];
-console.log(mag7.shift());                                  // FB removed
-console.log(mag7);                                          // AMZN, AAPL, NFLX, GOOG
-
-// Unshift (prepend META, NVDA, MSFT)
-mag7.unshift("META", "NVDA", "MSFT");
-console.log(mag7);
-
-// splice data (insert or replace data in an array)
-const bballTeam = ["Jordan", "Pippen", "Bill"];             // 0 - 2
-const index = 2;
-const newPlayer = "Steve Carr";  
-bballTeam.splice(index, 0, newPlayer);                      // ["Jordan", "Pippen", "Steve Carr", "Bill"]                           
-console.log(bballTeam);
-
-bballTeam.splice(bballTeam.length - 1, 1, "Rodman");        // Replace "Bill" with "Rodman" 
-console.log(bballTeam);
+// reverse() the elements of an array
 
 // ---------
 // 2. LOOPS
 // ---------
 
 // i - for loops (Simulate a countdown using a for loop)
-// Implement your code here
-
-// Do a count up (1 - 10)
-const max = 10;
-for (let index = 1; index <= max; index++) {
-   console.log(index);
-}
-
-// change the index, the condition and the step (variables that can change)
-const max100 = 100;
-for (let index = 10; index <= max100 ; index = index + 10) {
-    console.log(index);                                         // 10, 20, 30, 40, 50 ... 100
-}
-
-// count down (10 - 1); TERNARY operation
-for (let index = max; index >= 0 ; index--) {
-    // if(condition) ? execute if condition block : else block (ternary operation)
-    (index === 0) ? console.log("Merry X'mas") : console.log(index);
-}
 
 
 // ii - for-each loop
-// Implement your code here
-const tickerSymbols = ["META", "AMZN", "GOOG", "MSFT"];
 
-for (let index = 0; index < tickerSymbols.length; index++) {
-    console.log(`${index + 1}. ${tickerSymbols[index]}`);
-}
 
-tickerSymbols.forEach((element, index) => { console.log(`${index + 1}. ${element}`) });
+// iii - do-while loop (execute first, check for the condition later)
 
-// iii - do-while loop (do first, check later)
-// Implement your code here
-// let i = 0;
 
-do {
-    console.log(i); // print 0 to 10
-    i++;
-} while (i <= 5);
+// -- Uncomment the code below to test -- 
+// let getName = "";
+
+// do{ // start executing first
+//     getName = prompt("Please enter your name:");
+    
+//     if(getName !== "")
+//         document.getElementById("displayName").textContent = getName;
+
+// } while(getName == ""); // check later
+
 
 // iv - while loop (check the conditions first before running the while loop)
-// Implement your code here
 
-let j = 0;
-while (j <= 10) {
-    console.log(j); // print 0 to 10
-    j++;
-}
+
+// -- Uncomment the code below to test -- 
+// a similar approach to the above example, but using a while loop instead
+
+// -- Uncomment the code below to test -- 
+// let getName2 = "";
+
+// while(getName2 == ""){ // check first, before executing
+//     getName2 = prompt("Please enter your name:");
+
+//     if(getName2 !== "")
+//         document.getElementById("displayName").textContent = getName2;
+// }
+
+// another example of a while loop
+// print 1 to 10
+
+// -- Uncomment the code below to test -- 
+
+// let countUp = 1;
+
+// while (countUp <= 10)
+// {
+//     console.log ("Counting up: " + countUp);
+//     countUp++;
+// }

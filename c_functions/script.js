@@ -33,6 +33,4 @@ Hint:
 */
 function validateInputs(choice = "", name = ""){
 
-  return choice !== "" && name !== "";
-
 }
